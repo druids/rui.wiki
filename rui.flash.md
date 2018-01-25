@@ -19,4 +19,4 @@ A message disappears after timeout or closing the message could be disabled.
 (add-message db severity text timeout id dismissible?)
 ```
 
-Full example see [here](https://github.com/druids/rui/blob/master/dev/src/cljs/rui_demo/flash.cljs)
+[Full example](https://github.com/druids/rui/blob/master/dev/src/cljs/rui_demo/flash.cljs) and [source code](https://github.com/druids/rui/blob/master/src/cljs/rui/flash/components.cljs)
