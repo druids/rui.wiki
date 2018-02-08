@@ -2,3 +2,4 @@
 * [rui.flash](rui.flash)
 * [rui.icons](rui.icons)
 * [rui.buttons](rui.buttons)
+* [rui.forms] (rui.forms)
